@@ -1,0 +1,1 @@
+# Sample addon, no code
